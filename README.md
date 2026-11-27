@@ -76,6 +76,10 @@ I'm a **Computer Systems Engineer** with a strong interest in Software Engineeri
         <li>Data Structures</li>
         <li>Database Systems</li>
         <li>Version Control</li>
+        <li>Diseño de APIs e integraciones</li>
+        <li>Optimización de Rendimiento</li>
+        <li>Ingeniería del Caos</li>
+        <li></li>
       </ul>
 
   </td>
