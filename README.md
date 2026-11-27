@@ -1,4 +1,4 @@
-# [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Playwrite+Australia+SA+Guides+&size=30&pause=1000&color=FFFFFF&width=435&lines=Un+Placer+Sumamente+Grato%2C+Angel+Ayala+)](https://git.io/typing-svg), Angel Ayala 👋
+# [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Playwrite+Australia+SA+Guides+&size=30&pause=1000&color=FFFFFF&width=435&lines=Un+Placer+Sumamente+Grato%2C+Angel+Ayala+)](https://git.io/typing-svg),
 
 > Exploring the intersection of music, engineering, intelligent systems, and technological innovation.
 
