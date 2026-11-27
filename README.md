@@ -15,6 +15,8 @@
 
 Discover my musical world, inspirations, and listening experience on [**Spotify · Angel Ayala**](https://open.spotify.com/user/31tculx4ha3p6sqbymbzogp6sndy?si=3c5aed4a15264077).
 
+---
+
 # 🚀 Biographical Note
 
 I'm a **Computer Systems Engineer** with a strong interest in Software Engineering, Artificial Intelligence, Machine Learning, and scalable infrastructure. Combining hands-on development, technical research, and continuous learning to explore intelligent systems and modern engineering architectures.
@@ -60,7 +62,7 @@ I'm a **Computer Systems Engineer** with a strong interest in Software Engineeri
 - Version Control
 
 </td>
-<td width="50%" valign="top">
+<td width="60%" valign="top">
 
 ### ⚙️ Infrastructure & DevOps
 
