@@ -23,68 +23,95 @@ I'm a **Computer Systems Engineer** with a strong interest in Software Engineeri
 
 ## 🧩 Technical Skills & Areas of Knowledge
 
-<table>
-<tr>
-<td width="60%" valign="top">
 
-### 🧠 Artificial Intelligence & Machine Learning
+<table width="100%" border="0" cellpadding="14" cellspacing="8">
+  <tr>
+    <!-- 01: AI - LARGE CARD -->
+    <td width="60%" valign="top" bgcolor="#F0F4F8">
+      <p><sub><b>01 / INTELLIGENCE</b></sub></p>
+      <h3>🧠 Artificial Intelligence & Machine Learning</h3>
+      <ul>
+        <li>Machine Learning & Deep Learning</li>
+        <li>Transformer Architectures</li>
+        <li>Attention Mechanisms (<i>Self-Attention</i>)</li>
+        <li>Convolutional Neural Networks (CNNs)</li>
+        <li>Object Detection (YOLO)</li>
+        <li>Reinforcement Learning (RL)</li>
+      </ul>
+    </td>
 
-- Machine Learning & Deep Learning
-- Transformer Architectures
-- Attention Mechanisms (*Self-Attention*)
-- Convolutional Neural Networks (CNNs)
-- Object Detection (YOLO)
-- Reinforcement Learning (RL)
+    <!-- 02: MATHEMATICS -->
+    <td width="40%" valign="top" bgcolor="#F0F4F8">
+      <p><sub><b>02 / MATHEMATICAL SCIENCES</b></sub></p>
+      <h3>📊 Mathematical & Statistical Foundations</h3>
+      <ul>
+        <li>Probability & Statistics</li>
+        <li>Probability Distributions</li>
+        <li>Bayesian Inference</li>
+        <li>Likelihood Functions</li>
+        <li>Multivariable Calculus</li>
+        <li>Gradient Descent</li>
+        <li>Model Evaluation Metrics</li>
+      </ul>
+    </td>
+  </tr>
 
-</td>
-<td width="60%" valign="top">
+  <tr>
+    <!-- 03: SOFTWARE -->
+    <td width="40%" valign="top" bgcolor="#F0F4F8">
+      <p><sub><b>03 / SOFTWARE SYSTEMS</b></sub></p>
+      <h3>💻 Software Engineering</h3>
+      <ul>
+        <li>Full Stack Development</li>
+        <li>Data Structures</li>
+        <li>Database Systems</li>
+        <li>Version Control</li>
+      </ul>
+    </td>
 
-### 📊 Mathematical & Statistical 
+    <!-- 04: INFRASTRUCTURE - LARGE CARD -->
+    <td width="60%" valign="top" bgcolor="#F0F4F8">
+      <p><sub><b>04 / SYSTEMS & INFRASTRUCTURE</b></sub></p>
+      <h3>⚙️ Infrastructure & DevOps</h3>
 
-- Probability & Statistics
-- Probability Distributions
-- Bayesian Inference
-- Likelihood Functions
-- Model Evaluation Metrics
-- Cálculo Multivariable
-- Gradient Descent
+      <b>Connectivity & Networking</b>
+      <ul>
+        <li>Network Connectivity</li>
+        <li>Network Time Protocol (NTP)</li>
+      </ul>
 
-</td>
-</tr>
-<tr>
-<td width="60%" valign="top">
+      <b>Systems & Data Center Infrastructure</b>
+      <ul>
+        <li>Operating Systems & Virtualization</li>
+        <li>On-Premises Infrastructure</li>
+        <li>Data Center Infrastructure</li>
+      </ul>
 
-### 💻 Software Engineering
+      <b>Storage & Data Protection</b>
+      <ul>
+        <li>Hardware Backup Solutions</li>
+        <li>Hardware Storage Systems</li>
+      </ul>
 
-- Full Stack Development
-- Data Structures
-- Database Systems
-- Version Control
+      <b>DevOps & Automation</b>
+      <ul>
+        <li>Containers & Orchestration</li>
+        <li>Infrastructure as Code (IaC)</li>
+      </ul>
+    </td>
+  </tr>
 
-</td>
-<td width="60%" valign="top">
-
-### ⚙️ Infrastructure & DevOps
-
-- Network Connectivity
-- Operating Systems & Virtualization
-- On-Premises Infrastructure
-- Data Center Infrastructure
-- Hardware Backup Solutions
-- Hardware Storage Systems
-- Network Time Protocol (NTP)
-- Containers & Orchestration
-- Infrastructure as Code (IaC)
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 📚 Engineering Practices & Continuous Development
-
-Continuous Learning · Technical Research · Independent Studies
-
-</td>
-</tr>
+  <!-- 05: FULL-WIDTH CARD -->
+  <tr>
+    <td colspan="2" valign="top" bgcolor="#F0F4F8">
+      <p><sub><b>05 / PROFESSIONAL DEVELOPMENT</b></sub></p>
+      <h3>📚 Engineering Practices & Continuous Development</h3>
+      <p align="center">
+        Continuous Learning &nbsp; · &nbsp;
+        Technical Research &nbsp; · &nbsp;
+        Independent Studies
+      </p>
+    </td>
+  </tr>
 </table>
+
