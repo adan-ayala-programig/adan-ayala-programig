@@ -21,10 +21,7 @@ Discover my musical world, inspirations, and listening experience on [**Spotify 
 
 I'm a **Computer Systems Engineer** with a strong interest in Software Engineering, Artificial Intelligence, Machine Learning, and scalable infrastructure. Combining hands-on development, technical research, and continuous learning to explore intelligent systems and modern engineering architectures.
 
-## 🧩 Technical Skills & Areas of Knowledge
-
 ---
-
 <h2>🧩 Technical Skills & Areas of Knowledge</h2>
 
 <table width="100%" cellpadding="16" cellspacing="8" border="0">
