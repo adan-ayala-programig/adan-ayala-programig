@@ -1,4 +1,4 @@
-# [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Playwrite+AU+SA+Guides&size=31&pause=1000&color=FFFFFF&vCenter=true&multiline=true&width=750&lines=An+extremely+gratifying+pleasure%2C+Angel+Ayala)](https://git.io/typing-svg)
+# [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Playwrite+AU+SA+Guides&size=34&pause=1000&color=FFFFFF&vCenter=true&multiline=true&width=750&lines=A+genuine+delight%2C+Angel+Ayala)](https://git.io/typing-svg)
 
 
 > Exploring the intersection of music, engineering, intelligent systems, and technological innovation.
