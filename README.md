@@ -17,11 +17,16 @@ Discover my musical world, inspirations, and listening experience on [**Spotify 
 
 # 🚀 Biographical Note
 
-I'm a **Computer Systems Engineer** with a strong interest in software engineering, artificial intelligence, machine learning, and scalable infrastructure. I continuously expand my technical knowledge, combining software development foundations with intelligent systems and modern engineering practices.
+I'm a **Computer Systems Engineer** with a strong interest in Software Engineering, Artificial Intelligence, Machine Learning, and scalable infrastructure. Combining hands-on development, technical research, and continuous learning to explore intelligent systems and modern engineering architectures.
 
-## 🛠 Technical Skills & Areas of Knowledge
+## 🧩 Technical Skills & Areas of Knowledge
 
-### 🧠 Artificial Intelligence & Machine Learning
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧠 AI & Machine Learning
+
 - Machine Learning & Deep Learning
 - Transformer Architectures
 - Attention Mechanisms (*Self-Attention*)
@@ -29,22 +34,34 @@ I'm a **Computer Systems Engineer** with a strong interest in software engineeri
 - Object Detection (YOLO)
 - Reinforcement Learning (RL)
 
-### 📊 Mathematical & Statistical Foundations
-- Probability and Statistical Analysis
+</td>
+<td width="50%" valign="top">
+
+### 📊 Mathematical Foundations
+
+- Probability & Statistics
 - Probability Distributions
 - Bayesian Inference
 - Likelihood Functions
 - Model Evaluation Metrics
 
-### 💻 Software Engineering & Data Management
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💻 Software Engineering
+
+- Full Stack Development
 - Data Structures
 - Database Systems
 - Version Control
-- Full Stack Development
+
+</td>
+<td width="50%" valign="top">
 
 ### ⚙️ Infrastructure & DevOps
-- Containers & Orchestration
-- Infrastructure as Code (IaC)
+
 - Network Connectivity
 - Operating Systems & Virtualization
 - On-Premises Infrastructure
@@ -52,7 +69,18 @@ I'm a **Computer Systems Engineer** with a strong interest in software engineeri
 - Hardware Backup Solutions
 - Hardware Storage Systems
 - Network Time Protocol (NTP)
+- Containers & Orchestration
+- Infrastructure as Code (IaC)
 
-### 📚 Engineering Practices
-- Continuous Learning
-- Technical Research & Independent Studies
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 📚 Engineering Practices & Continuous Development
+
+Continuous Learning · Technical Research · Independent Studies
+
+</td>
+</tr>
+</table>
