@@ -39,7 +39,8 @@ I'm a **Computer Systems Engineer** with a strong interest in Software Engineeri
         <li>Reinforcement Learning (RL)</li>
       </ul>
     </td>
-
+   </tr>
+   <tr>
     <!-- 02: MATHEMATICS -->
     <td width="40%" valign="top" bgcolor="#F0F4F8">
       <p><sub><b>02 / MATHEMATICAL SCIENCES</b></sub></p>
