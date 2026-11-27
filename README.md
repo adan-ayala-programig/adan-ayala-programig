@@ -23,9 +23,9 @@ I'm a **Computer Systems Engineer** with a strong interest in Software Engineeri
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="60%" valign="top">
 
-### 🧠 AI & Machine Learning
+### 🧠 Artificial Intelligence & Machine Learning
 
 - Machine Learning & Deep Learning
 - Transformer Architectures
@@ -35,7 +35,7 @@ I'm a **Computer Systems Engineer** with a strong interest in Software Engineeri
 - Reinforcement Learning (RL)
 
 </td>
-<td width="50%" valign="top">
+<td width="60%" valign="top">
 
 ### 📊 Mathematical Foundations
 
