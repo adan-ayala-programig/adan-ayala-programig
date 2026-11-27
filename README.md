@@ -37,13 +37,15 @@ I'm a **Computer Systems Engineer** with a strong interest in Software Engineeri
 </td>
 <td width="60%" valign="top">
 
-### 📊 Mathematical & Statistical Foundations
+### 📊 Mathematical & Statistical 
 
 - Probability & Statistics
 - Probability Distributions
 - Bayesian Inference
 - Likelihood Functions
 - Model Evaluation Metrics
+- Cálculo Multivariable
+- Gradient Descent
 
 </td>
 </tr>
