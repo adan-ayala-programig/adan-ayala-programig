@@ -23,34 +23,38 @@ I'm a **Computer Systems Engineer** with a strong interest in Software Engineeri
 
 ## 🧩 Technical Skills & Areas of Knowledge
 
+---
 
 <h2>🧩 Technical Skills & Areas of Knowledge</h2>
 
-<table width="100%" cellpadding="14" cellspacing="8" border="0">
+<table width="100%" cellpadding="16" cellspacing="8" border="0">
 
+  <!-- ROW 1: AI (2/3) + MATHEMATICS (1/3) -->
   <tr>
     <td colspan="2" width="66.67%" valign="top" bgcolor="#182A42">
 
-      <p><strong>01 &nbsp; / &nbsp; INTELLIGENCE</strong></p>
-      <h3>🧠 Artificial Intelligence & Machine Learning</h3>
+  <p><sub><b>01 / INTELLIGENCE</b></sub></p>
 
-      <ul>
+  <h3>🧠 Artificial Intelligence & Machine Learning</h3>
+
+  <ul>
         <li>Machine Learning & Deep Learning</li>
         <li>Transformer Architectures</li>
-        <li>Attention Mechanisms (<em>Self-Attention</em>)</li>
+        <li>Attention Mechanisms (<i>Self-Attention</i>)</li>
         <li>Convolutional Neural Networks (CNNs)</li>
         <li>Object Detection (YOLO)</li>
         <li>Reinforcement Learning (RL)</li>
       </ul>
 
-    </td>
+  </td>
 
-    <td width="33.33%" valign="top" bgcolor="#263B35">
+  <td width="33.33%" valign="top" bgcolor="#263B35">
 
-      <p><strong>02 &nbsp; / &nbsp; MATHEMATICS</strong></p>
-      <h3>📊 Mathematical & Statistical Foundations</h3>
+  <p><sub><b>02 / MATHEMATICS</b></sub></p>
 
-      <ul>
+  <h3>📊 Mathematical & Statistical Foundations</h3>
+
+  <ul>
         <li>Probability & Statistics</li>
         <li>Probability Distributions</li>
         <li>Bayesian Inference</li>
@@ -60,72 +64,75 @@ I'm a **Computer Systems Engineer** with a strong interest in Software Engineeri
         <li>Model Evaluation Metrics</li>
       </ul>
 
-    </td>
+   </td>
   </tr>
 
+  <!-- ROW 2: SOFTWARE (1/3) + INFRASTRUCTURE (2/3) -->
   <tr>
     <td width="33.33%" valign="top" bgcolor="#3A3048">
 
-      <p><strong>03 &nbsp; / &nbsp; SOFTWARE SYSTEMS</strong></p>
-      <h3>💻 Software Engineering</h3>
+  <p><sub><b>03 / SOFTWARE SYSTEMS</b></sub></p>
 
-      <ul>
+  <h3>💻 Software Engineering</h3>
+
+  <ul>
         <li>Full Stack Development</li>
         <li>Data Structures</li>
         <li>Database Systems</li>
         <li>Version Control</li>
       </ul>
 
-    </td>
+  </td>
 
-    <td colspan="2" width="66.67%" valign="top" bgcolor="#423827">
+  <td colspan="2" width="66.67%" valign="top" bgcolor="#423827">
 
-      <p><strong>04 &nbsp; / &nbsp; SYSTEMS & INFRASTRUCTURE</strong></p>
-      <h3>⚙️ Infrastructure & DevOps</h3>
+  <p><sub><b>04 / SYSTEMS & INFRASTRUCTURE</b></sub></p>
 
-      <p><strong>Connectivity & Networking</strong></p>
+  <h3>⚙️ Infrastructure & DevOps</h3>
+
+  <p><b>Connectivity & Networking</b></p>
       <ul>
         <li>Network Connectivity</li>
         <li>Network Time Protocol (NTP)</li>
       </ul>
 
-      <p><strong>Operating Systems & Data Center</strong></p>
+  <p><b>Operating Systems & Data Center</b></p>
       <ul>
         <li>Operating Systems & Virtualization</li>
         <li>On-Premises Infrastructure</li>
         <li>Data Center Infrastructure</li>
       </ul>
 
-      <p><strong>Storage & Data Protection</strong></p>
-      <ul>
-        <li>Hardware Backup Solutions</li>
-        <li>Hardware Storage Systems</li>
-      </ul>
+  <p><b>Storage & Data Protection</b></p>
+  <ul>
+   <li>Hardware Backup Solutions</li>
+  <li>Hardware Storage Systems</li>
+  </ul>
 
-      <p><strong>DevOps & Infrastructure Automation</strong></p>
-      <ul>
-        <li>Containers & Orchestration</li>
-        <li>Infrastructure as Code (IaC)</li>
-      </ul>
+   <p><b>DevOps & Infrastructure Automation</b></p>
+  <ul>
+   <li>Containers & Orchestration</li>
+   <li>Infrastructure as Code (IaC)</li>
+   </ul>
 
-    </td>
+  </td>
   </tr>
 
+  <!-- ROW 3: FULL-WIDTH CARD -->
   <tr>
     <td colspan="3" width="100%" valign="top" bgcolor="#252F40">
 
-      <p><strong>05 &nbsp; / &nbsp; PROFESSIONAL DEVELOPMENT</strong></p>
-      <h3>📚 Engineering Practices & Continuous Development</h3>
+  <p><sub><b>05 / PROFESSIONAL DEVELOPMENT</b></sub></p>
 
-      <p align="center">
-        Continuous Learning
-        &nbsp; · &nbsp;
-        Technical Research
-        &nbsp; · &nbsp;
-        Independent Studies
-      </p>
+ <h3>📚 Engineering Practices & Continuous Development</h3>
 
-    </td>
+<p align="center">
+  Continuous Learning &nbsp; · &nbsp;
+  Technical Research &nbsp; · &nbsp;
+   Independent Studies 
+</p>
+
+  </td>
   </tr>
 
 </table>
