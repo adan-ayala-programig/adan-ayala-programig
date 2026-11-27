@@ -1,16 +1,15 @@
-## Hi there 👋
+# Sumamente Grato Placer, Angel Ayala 👋
 
-<!--
-**adan-ayala-programig/adan-ayala-programig** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> Exploring the intersection of music, engineering, intelligent systems, and technological innovation.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📚 Currently Studying & Independent Studies
+
+♯ ♭ ♮ **Musical Composition** · 🔍 **Requirements Engineering** · 📑 **Product Management** · ⚙️ **Machine Learning Engineering** · 🧠 **Artificial Intelligence Engineering** · **Infrastructure Engineering** · **Cybersecurity Engineering** · **Blockchain Engineering**
+
+---
+
+### 🎧 My Musical Universe
+
+Discover my musical world, inspirations, and listening experience on [**Spotify · Angel Ayala**](https://open.spotify.com/user/31tculx4ha3p6sqbymbzogp6sndy?si=3c5aed4a15264077).
