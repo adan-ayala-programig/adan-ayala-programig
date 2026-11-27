@@ -37,7 +37,7 @@ I'm a **Computer Systems Engineer** with a strong interest in Software Engineeri
 </td>
 <td width="60%" valign="top">
 
-### 📊 Mathematical Foundations
+### 📊 Mathematical & Statistical Foundations
 
 - Probability & Statistics
 - Probability Distributions
@@ -48,7 +48,7 @@ I'm a **Computer Systems Engineer** with a strong interest in Software Engineeri
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="60%" valign="top">
 
 ### 💻 Software Engineering
 
