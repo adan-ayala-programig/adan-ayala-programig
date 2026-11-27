@@ -24,27 +24,32 @@ I'm a **Computer Systems Engineer** with a strong interest in Software Engineeri
 ## 🧩 Technical Skills & Areas of Knowledge
 
 
-<table width="100%" border="0" cellpadding="14" cellspacing="8">
+<h2>🧩 Technical Skills & Areas of Knowledge</h2>
+
+<table width="100%" cellpadding="14" cellspacing="8" border="0">
+
   <tr>
-    <!-- 01: AI - LARGE CARD -->
-    <td width="60%" valign="top" bgcolor="#F0F4F8">
-      <p><sub><b>01 / INTELLIGENCE</b></sub></p>
+    <td colspan="2" width="66.67%" valign="top" bgcolor="#182A42">
+
+      <p><strong>01 &nbsp; / &nbsp; INTELLIGENCE</strong></p>
       <h3>🧠 Artificial Intelligence & Machine Learning</h3>
+
       <ul>
         <li>Machine Learning & Deep Learning</li>
         <li>Transformer Architectures</li>
-        <li>Attention Mechanisms (<i>Self-Attention</i>)</li>
+        <li>Attention Mechanisms (<em>Self-Attention</em>)</li>
         <li>Convolutional Neural Networks (CNNs)</li>
         <li>Object Detection (YOLO)</li>
         <li>Reinforcement Learning (RL)</li>
       </ul>
+
     </td>
-  
-   <tr>
-    <!-- 02: MATHEMATICS -->
-    <td width="40%" valign="top" bgcolor="#F0F4F8">
-      <p><sub><b>02 / MATHEMATICAL SCIENCES</b></sub></p>
+
+    <td width="33.33%" valign="top" bgcolor="#263B35">
+
+      <p><strong>02 &nbsp; / &nbsp; MATHEMATICS</strong></p>
       <h3>📊 Mathematical & Statistical Foundations</h3>
+
       <ul>
         <li>Probability & Statistics</li>
         <li>Probability Distributions</li>
@@ -54,65 +59,77 @@ I'm a **Computer Systems Engineer** with a strong interest in Software Engineeri
         <li>Gradient Descent</li>
         <li>Model Evaluation Metrics</li>
       </ul>
+
     </td>
   </tr>
 
   <tr>
-    <!-- 03: SOFTWARE -->
-    <td width="40%" valign="top" bgcolor="#F0F4F8">
-      <p><sub><b>03 / SOFTWARE SYSTEMS</b></sub></p>
+    <td width="33.33%" valign="top" bgcolor="#3A3048">
+
+      <p><strong>03 &nbsp; / &nbsp; SOFTWARE SYSTEMS</strong></p>
       <h3>💻 Software Engineering</h3>
+
       <ul>
         <li>Full Stack Development</li>
         <li>Data Structures</li>
         <li>Database Systems</li>
         <li>Version Control</li>
       </ul>
+
     </td>
 
-    <!-- 04: INFRASTRUCTURE - LARGE CARD -->
-    <td width="60%" valign="top" bgcolor="#F0F4F8">
-      <p><sub><b>04 / SYSTEMS & INFRASTRUCTURE</b></sub></p>
+    <td colspan="2" width="66.67%" valign="top" bgcolor="#423827">
+
+      <p><strong>04 &nbsp; / &nbsp; SYSTEMS & INFRASTRUCTURE</strong></p>
       <h3>⚙️ Infrastructure & DevOps</h3>
 
-      <b>Connectivity & Networking</b>
+      <p><strong>Connectivity & Networking</strong></p>
       <ul>
         <li>Network Connectivity</li>
         <li>Network Time Protocol (NTP)</li>
       </ul>
 
-      <b>Systems & Data Center Infrastructure</b>
+      <p><strong>Operating Systems & Data Center</strong></p>
       <ul>
         <li>Operating Systems & Virtualization</li>
         <li>On-Premises Infrastructure</li>
         <li>Data Center Infrastructure</li>
       </ul>
 
-      <b>Storage & Data Protection</b>
+      <p><strong>Storage & Data Protection</strong></p>
       <ul>
         <li>Hardware Backup Solutions</li>
         <li>Hardware Storage Systems</li>
       </ul>
 
-      <b>DevOps & Automation</b>
+      <p><strong>DevOps & Infrastructure Automation</strong></p>
       <ul>
         <li>Containers & Orchestration</li>
         <li>Infrastructure as Code (IaC)</li>
       </ul>
+
     </td>
   </tr>
 
-  <!-- 05: FULL-WIDTH CARD -->
   <tr>
-    <td colspan="2" valign="top" bgcolor="#F0F4F8">
-      <p><sub><b>05 / PROFESSIONAL DEVELOPMENT</b></sub></p>
+    <td colspan="3" width="100%" valign="top" bgcolor="#252F40">
+
+      <p><strong>05 &nbsp; / &nbsp; PROFESSIONAL DEVELOPMENT</strong></p>
       <h3>📚 Engineering Practices & Continuous Development</h3>
+
       <p align="center">
-        Continuous Learning &nbsp; · &nbsp;
-        Technical Research &nbsp; · &nbsp;
+        Continuous Learning
+        &nbsp; · &nbsp;
+        Technical Research
+        &nbsp; · &nbsp;
         Independent Studies
       </p>
+
     </td>
   </tr>
+
 </table>
+
+
+
 
