@@ -40,6 +40,9 @@ I'm a **Computer Systems Engineer** with a strong interest in Software Engineeri
         <li>Convolutional Neural Networks (CNNs)</li>
         <li>Object Detection (YOLO)</li>
         <li>Reinforcement Learning (RL)</li>
+        <li>Feature Engineering</li>
+        <li>MCP & UTCP</li>
+        <li>Reward systems</li>
       </ul>
 
   </td>
@@ -76,10 +79,9 @@ I'm a **Computer Systems Engineer** with a strong interest in Software Engineeri
         <li>Data Structures</li>
         <li>Database Systems</li>
         <li>Version Control</li>
-        <li>Diseño de APIs e integraciones</li>
-        <li>Optimización de Rendimiento</li>
-        <li>Ingeniería del Caos</li>
-        <li></li>
+        <li>API and Integration Design</li>
+        <li>Performance Optimization</li>
+        <li>Chaos Engineering</li>
       </ul>
 
   </td>
