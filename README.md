@@ -1,4 +1,4 @@
-# Sumamente Grato Placer, Angel Ayala 👋
+# Un Placer Sumamente Grato, Angel Ayala 👋
 
 > Exploring the intersection of music, engineering, intelligent systems, and technological innovation.
 
