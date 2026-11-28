@@ -19,7 +19,7 @@
 
 ---
 
-# 🚀 Biographical Note
+![Biographical Note](https://img.shields.io/badge/🚀-Biographical-F5B027?style=for-the-badge&labelColor=FAFAF9)![Note](https://img.shields.io/badge/Note-F5276C?style=for-the-badge&labelColor=F5276C)
 
 I'm a **Computer Systems Engineer** with a strong interest in Software Engineering, Artificial Intelligence, Machine Learning, and scalable infrastructure. Combining hands-on development, technical research, and continuous learning to explore intelligent systems and modern engineering architectures.
 
