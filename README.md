@@ -18,15 +18,16 @@
   </a>
 
 ---
+<h1>
+  <img src="https://img.shields.io/badge/%F0%9F%9A%80-Biographical-F5B027?style=for-the-badge&labelColor=278FF5" alt="Rocket Biographical" width="340"    /><img src="https://img.shields.io/badge/-Note-F5276C?style=for-the-badge&labelColor=F5276C" alt="Note" width="124"/>
+</h1>
 
-![Biographical Note](https://img.shields.io/badge/🚀-Biographical-F5B027?style=for-the-badge&labelColor=FAFAF9)![Note](https://img.shields.io/badge/Note-F5276C?style=for-the-badge&labelColor=F5276C)
 
 I'm a **Computer Systems Engineer** with a strong interest in Software Engineering, Artificial Intelligence, Machine Learning, and scalable infrastructure. Combining hands-on development, technical research, and continuous learning to explore intelligent systems and modern engineering architectures.
 
 <h2>🧩 Technical Skills & Areas of Knowledge</h2>
 
 <table width="100%" cellpadding="16" cellspacing="8" border="0">
-
   <!-- ROW 1: AI (2/3) + MATHEMATICS (1/3) -->
   <tr>
     <td colspan="2" width="66.67%" valign="top" bgcolor="#182A42">
