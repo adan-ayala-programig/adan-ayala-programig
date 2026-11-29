@@ -24,7 +24,7 @@
 [![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31tculx4ha3p6sqbymbzogp6sndy&theme=spotify&count=6&width=560&radius=4&time=0&unique=1&duration=1&footer=wave&bg_color=18181b&text_color=f4f4f5&artist_color=a1a1aa&meta_color=a1a1aa&accent_color=27f58f&logo_color=27f58f)](https://open.spotify.com/user/31tculx4ha3p6sqbymbzogp6sndy) 
 
  <a href="https://open.spotify.com/user/31tculx4ha3p6sqbymbzogp6sndy?si=3c5aed4a15264077"> 
-    <img src="https://img.shields.io/badge/My_Musical_World,_inspirations,_and_listening_experience_on-A8F527?style=for-the-badge&logo=spotify&logoColor=black" alt="Spotify — My Musical Universe"/>
+    <img src="https://img.shields.io/badge/My_Musical_World,_inspirations,_and_listening_experience_on-A8F527?style=for-the-badge" alt="Spotify — My Musical Universe"/>
   </a>
 
 
