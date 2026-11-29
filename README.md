@@ -1,6 +1,17 @@
+
+<h1 align="center">
+  <a href="https://git.io/typing-svg">
+    <img
+      src="https://readme-typing-svg.demolab.com/?font=Playwrite+AU+SA+Guides&size=37&pause=1000&color=FFFFFF&center=true&vCenter=true&multiline=true&width=790&height=70&lines=A+genuine+delight%2C+Angel+Ayala"
+      alt="A genuine delight, Angel Ayala"
+    />
+  </a>
+</h1>
+
+
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-# [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Playwrite+AU+SA+Guides&size=34&pause=1000&color=FFFFFF&vCenter=true&multiline=true&width=750&lines=A+genuine+delight%2C+Angel+Ayala)](https://git.io/typing-svg)
+# 
 
 
 > Exploring the intersection of music, engineering, intelligent systems, and technological innovation.
