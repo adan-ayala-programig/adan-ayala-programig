@@ -1,3 +1,5 @@
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+
 # [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Playwrite+AU+SA+Guides&size=34&pause=1000&color=FFFFFF&vCenter=true&multiline=true&width=750&lines=A+genuine+delight%2C+Angel+Ayala)](https://git.io/typing-svg)
 
 
@@ -12,16 +14,17 @@
 ---
 
 ### 🎧 My Musical Universe
+[![Spotify recently played](https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31tculx4ha3p6sqbymbzogp6sndy&theme=spotify&count=6&width=560&radius=4&time=0&unique=1&duration=1&footer=wave&bg_color=18181b&text_color=f4f4f5&artist_color=a1a1aa&meta_color=a1a1aa&accent_color=27f58f&logo_color=27f58f)](https://open.spotify.com/user/31tculx4ha3p6sqbymbzogp6sndy) 
 
- <a href="https://open.spotify.com/user/31tculx4ha3p6sqbymbzogp6sndy?si=3c5aed4a15264077">
-    <img src="https://img.shields.io/badge/Spotify-Discover_My_Musical_World,_inspirations,_and_listening_experience_on-A8F527?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify — My Musical Universe"/>
+ <a href="https://open.spotify.com/user/31tculx4ha3p6sqbymbzogp6sndy?si=3c5aed4a15264077"> 
+    <img src="https://img.shields.io/badge/My_Musical_World,_inspirations,_and_listening_experience_on-A8F527?style=for-the-badge&logo=spotify&logoColor=black" alt="Spotify — My Musical Universe"/>
   </a>
+
 
 ---
 <h1>
   <img src="https://img.shields.io/badge/%F0%9F%9A%80-Biographical-F5B027?style=for-the-badge&labelColor=278FF5" alt="Rocket Biographical" width="340"    /><img src="https://img.shields.io/badge/-Note-F5276C?style=for-the-badge&labelColor=F5276C" alt="Note" width="124"/>
 </h1>
-
 
 I'm a **Computer Systems Engineer** with a strong interest in Software Engineering, Artificial Intelligence, Machine Learning, and scalable infrastructure. Combining hands-on development, technical research, and continuous learning to explore intelligent systems and modern engineering architectures.
 
