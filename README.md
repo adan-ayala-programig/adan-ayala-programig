@@ -14,7 +14,7 @@
 ### 🎧 My Musical Universe
 
  <a href="https://open.spotify.com/user/31tculx4ha3p6sqbymbzogp6sndy?si=3c5aed4a15264077">
-    <img src="https://img.shields.io/badge/Spotify-Discover_My_Musical_World,_inspirations,_and_listening_experience_on-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify — My Musical Universe"/>
+    <img src="https://img.shields.io/badge/Spotify-Discover_My_Musical_World,_inspirations,_and_listening_experience_on-A8F527?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify — My Musical Universe"/>
   </a>
 
 ---
