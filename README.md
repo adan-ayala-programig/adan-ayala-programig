@@ -1,4 +1,3 @@
-
 <h1 align="center">
   <a href="https://git.io/typing-svg">
     <img
@@ -37,14 +36,24 @@ I'm a **Computer Systems Engineer** with a strong interest in Software Engineeri
 
 <h2>🧩 Technical Skills & Areas of Knowledge</h2>
 
+
 <table width="100%" cellpadding="16" cellspacing="8" border="0">
+  <colgroup>
+    <col width="16.6667%" />
+    <col width="16.6667%" />
+    <col width="16.6667%" />
+    <col width="16.6667%" />
+    <col width="16.6667%" />
+    <col width="16.6667%" />
+  </colgroup>
+
   <!-- ROW 1: AI (2/3) + MATHEMATICS (1/3) -->
   <tr>
-    <td colspan="2" width="66.67%" valign="top" bgcolor="#182A42">
+    <td colspan="4" width="66.67%" valign="top" bgcolor="#182A42">
 
   <p><sub><b>01 / INTELLIGENCE</b></sub></p>
 
-  <h3>🧠 Artificial Intelligence & Machine Learning</h3>
+   <h3>🧠 Artificial Intelligence & Machine Learning</h3>
 
   <ul>
         <li>Machine Learning & Deep Learning</li>
@@ -55,12 +64,12 @@ I'm a **Computer Systems Engineer** with a strong interest in Software Engineeri
         <li>Reinforcement Learning (RL)</li>
         <li>Feature Engineering</li>
         <li>MCP & UTCP</li>
-        <li>Reward systems</li>
-      </ul>
+        <li>Reward Systems</li>
+     </ul>
 
-  </td>
+   </td>
 
-  <td width="33.33%" valign="top" bgcolor="#263B35">
+<td colspan="2" width="33.33%" valign="top" bgcolor="#263B35">
 
   <p><sub><b>02 / MATHEMATICS</b></sub></p>
 
@@ -76,16 +85,16 @@ I'm a **Computer Systems Engineer** with a strong interest in Software Engineeri
         <li>Model Evaluation Metrics</li>
       </ul>
 
-   </td>
+  </td>
   </tr>
 
   <!-- ROW 2: SOFTWARE (1/3) + INFRASTRUCTURE (2/3) -->
   <tr>
-    <td width="33.33%" valign="top" bgcolor="#3A3048">
+    <td colspan="2" width="33.33%" valign="top" bgcolor="#3A3048">
 
   <p><sub><b>03 / SOFTWARE SYSTEMS</b></sub></p>
 
-  <h3>💻 Software Engineering</h3>
+   <h3>💻 Software Engineering</h3>
 
   <ul>
         <li>Full Stack Development</li>
@@ -99,46 +108,52 @@ I'm a **Computer Systems Engineer** with a strong interest in Software Engineeri
 
   </td>
 
-  <td colspan="2" width="66.67%" valign="top" bgcolor="#423827">
+  <td colspan="4" width="66.67%" valign="top" bgcolor="#423827">
 
-  <p><sub><b>04 / SYSTEMS & INFRASTRUCTURE</b></sub></p>
+   <p><sub><b>04 / SYSTEMS & INFRASTRUCTURE</b></sub></p>
 
   <h3>⚙️ Infrastructure & DevOps</h3>
 
-  <p><b>Connectivity & Networking</b></p>
-      <ul>
+   <p><b>Connectivity & Networking</b></p>
+
+  <ul>
         <li>Network Connectivity</li>
         <li>Network Time Protocol (NTP)</li>
       </ul>
 
   <p><b>Operating Systems & Data Center</b></p>
-      <ul>
+
+  <ul>
         <li>Operating Systems & Virtualization</li>
         <li>On-Premises Infrastructure</li>
         <li>Data Center Infrastructure</li>
       </ul>
 
   <p><b>Storage & Data Protection</b></p>
-  <ul>
-   <li>Hardware Backup Solutions</li>
-  <li>Hardware Storage Systems</li>
+
+   <ul>
+        <li>Hardware Backup Solutions</li>
+        <li>Hardware Storage Systems</li>
   </ul>
 
    <p><b>DevOps & Infrastructure Automation</b></p>
+
   <ul>
-   <li>Containers & Orchestration</li>
-   <li>Infrastructure as Code (IaC)</li>
-   </ul>
+        <li>Containers & Orchestration</li>
+        <li>Infrastructure as Code (IaC)</li>
+  </ul>
 
-  </td>
+   </td>
   </tr>
-  
-<tr>
-  <td colspan="2" width="50.67%" valign="top" bgcolor="#182A42">
 
-  <p><sub><b>05 / Telecommunications</b></sub></p>
+  <!-- ROW 3: TELECOMMUNICATIONS (50%) + CYBERSECURITY (50%) -->
+  <tr>
 
-  <h3>📡Telecommunications Engineering</h3>
+  <td colspan="3" width="50%" valign="top" bgcolor="#182A42">
+
+   <p><sub><b>05 / TELECOMMUNICATIONS</b></sub></p>
+
+   <h3>📡 Telecommunications Engineering</h3>
 
   <ul>
         <li>Communication Protocols (TCP/IP, UDP, SIP, DNS)</li>
@@ -153,39 +168,41 @@ I'm a **Computer Systems Engineer** with a strong interest in Software Engineeri
 
   </td>
 
-<td width="40.33%" valign="top" bgcolor="#263B35">
+  <td colspan="3" width="50%" valign="top" bgcolor="#263B35">
 
-  <p><sub><b>06 /  Cybersecurity</b></sub></p>
+   <p><sub><b>06 / CYBERSECURITY</b></sub></p>
 
- <h3>🛡️ Cybersecurity Engineering</h3>
+   <h3>🛡️ Cybersecurity Engineering</h3>
 
-<ul>
-  <li>Network Security & Security Architecture</li>
-  <li>Network Protocols & Traffic Analysis (TCP/IP, DNS, HTTP/S, SSH)</li>
-  <li>Cryptography & Public Key Infrastructure (PKI)</li>
-  <li>Identity & Access Management (IAM)</li>
-  <li>Vulnerability Assessment & Penetration Testing</li>
-  <li>Ethical Hacking & Security Auditing</li>
-  <li>Threat Intelligence & Threat Modeling</li>
-  <li>Security Information & Event Management (SIEM)</li>
-  <li>Security Operations Center (SOC)</li>
-</ul>
+  <ul>
+        <li>Network Security & Security Architecture</li>
+        <li>Network Protocols & Traffic Analysis (TCP/IP, DNS, HTTP/S, SSH)</li>
+        <li>Cryptography & Public Key Infrastructure (PKI)</li>
+        <li>Identity & Access Management (IAM)</li>
+        <li>Vulnerability Assessment & Penetration Testing</li>
+        <li>Ethical Hacking & Security Auditing</li>
+        <li>Threat Intelligence & Threat Modeling</li>
+        <li>Security Information & Event Management (SIEM)</li>
+        <li>Security Operations Center (SOC)</li>
+      </ul>
 
-   </td>
-</tr>
-  <!-- ROW 3: FULL-WIDTH CARD -->
+  </td>
+  </tr>
+
+  <!-- ROW 4: PROFESSIONAL DEVELOPMENT (100%) -->
   <tr>
-    <td colspan="3" width="100%" valign="top" bgcolor="#252F40">
 
-  <p><sub><b>05 / PROFESSIONAL DEVELOPMENT</b></sub></p>
+  <td colspan="6" width="100%" valign="top" bgcolor="#252F40">
 
- <h3>📚 Engineering Practices & Continuous Development</h3>
+   <p><sub><b>07 / PROFESSIONAL DEVELOPMENT</b></sub></p>
 
-<p align="center">
-  Continuous Learning &nbsp; · &nbsp;
-  Technical Research &nbsp; · &nbsp;
-   Independent Studies 
-</p>
+  <h3>📚 Engineering Practices & Continuous Development</h3>
+
+  <p align="center">
+        Continuous Learning &nbsp; · &nbsp;
+        Technical Research &nbsp; · &nbsp;
+        Independent Studies
+    </p>
 
   </td>
   </tr>
