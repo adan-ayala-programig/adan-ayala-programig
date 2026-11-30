@@ -132,7 +132,47 @@ I'm a **Computer Systems Engineer** with a strong interest in Software Engineeri
 
   </td>
   </tr>
+  
+<tr>
+  <td colspan="2" width="50.67%" valign="top" bgcolor="#182A42">
 
+  <p><sub><b>05 / Telecommunications</b></sub></p>
+
+  <h3>📡Telecommunications Engineering</h3>
+
+  <ul>
+        <li>Communication Protocols (TCP/IP, UDP, SIP, DNS)</li>
+        <li>Digital Communications & Data Transmission</li>
+        <li>Software-Defined Networking (SDN)</li>
+        <li>Fiber-Optic Communications</li>
+        <li>Digital Signal Processing (DSP)</li>
+        <li>Traffic Engineering</li>
+        <li>Wireless Communications</li>
+        <li>Voice over IP (VoIP)</li>
+      </ul>
+
+  </td>
+
+<td width="40.33%" valign="top" bgcolor="#263B35">
+
+  <p><sub><b>06 /  Cybersecurity</b></sub></p>
+
+ <h3>🛡️ Cybersecurity Engineering</h3>
+
+<ul>
+  <li>Network Security & Security Architecture</li>
+  <li>Network Protocols & Traffic Analysis (TCP/IP, DNS, HTTP/S, SSH)</li>
+  <li>Cryptography & Public Key Infrastructure (PKI)</li>
+  <li>Identity & Access Management (IAM)</li>
+  <li>Vulnerability Assessment & Penetration Testing</li>
+  <li>Ethical Hacking & Security Auditing</li>
+  <li>Threat Intelligence & Threat Modeling</li>
+  <li>Security Information & Event Management (SIEM)</li>
+  <li>Security Operations Center (SOC)</li>
+</ul>
+
+   </td>
+</tr>
   <!-- ROW 3: FULL-WIDTH CARD -->
   <tr>
     <td colspan="3" width="100%" valign="top" bgcolor="#252F40">
