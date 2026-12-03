@@ -36,6 +36,6 @@ I'm a **Computer Systems Engineer** with a strong interest in Software Engineeri
 
 <h2>🧩 Technical Skills & Areas of Knowledge</h2>
 
-<img src="./.github/readme/aptitudes.svg" alt="stack" width="100%" />
+<img src="./.github/2.svg" alt="stack" width="100%" />
 
 
